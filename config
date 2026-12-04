@@ -1,41 +1,50 @@
 # ╔═══════════════════════════════════════════════════╗
-# ║         ghostty/config — Everforest Dark          ║
+# ║             ghostty/config — E-Ink Dark           ║
 # ╚═══════════════════════════════════════════════════╝
+
 # ── Font ──────────────────────────────────────────────
 font-size = 14
 # font-family = "JetBrainsMono Nerd Font"
+
 # ── Cursor ────────────────────────────────────────────
 cursor-style = block
 cursor-style-blink = false
-cursor-color = #83C092
-cursor-text = #2D353B
+cursor-color = #CCCCCC
+cursor-text = #181818
+
 # ── Selection ─────────────────────────────────────────
-selection-background = #3D484D
-selection-foreground = #D3C6AA
+selection-background = #4A4A4A
+selection-foreground = #FFFFFF
+
 # ── Window ────────────────────────────────────────────
 window-padding-x = 0
 window-padding-y = 0
 window-padding-balance = false
 window-padding-color = background
-# ── Everforest — Core ─────────────────────────────────
-background = #2D353B
-foreground = #D3C6AA
-# ── Everforest — 16-color Palette ─────────────────────
-palette = 0=#374145
-palette = 1=#E67E80
-palette = 2=#A7C080
-palette = 3=#DBBC7F
-palette = 4=#7FBBB3
-palette = 5=#D699B6
-palette = 6=#83C092
-palette = 7=#D3C6AA
-palette = 8=#3D484D
-palette = 9=#E67E80
-palette = 10=#A7C080
-palette = 11=#DBBC7F
-palette = 12=#7FBBB3
-palette = 13=#D699B6
-palette = 14=#83C092
-palette = 15=#E6DFC8
+
+# ── E-Ink Dark — Core ─────────────────────────────────
+background = #181818
+foreground = #CCCCCC
+
+# ── E-Ink Dark — 16-color Palette ─────────────────────
+palette = 0=#181818
+palette = 1=#A4A4A4
+palette = 2=#B8B8B8
+palette = 3=#C2C2C2
+palette = 4=#CCCCCC
+palette = 5=#D2D2D2
+palette = 6=#DADADA
+palette = 7=#E2E2E2
+palette = 8=#4A4A4A
+palette = 9=#B8B8B8
+palette = 10=#C2C2C2
+palette = 11=#CCCCCC
+palette = 12=#D2D2D2
+palette = 13=#DADADA
+palette = 14=#E2E2E2
+palette = 15=#FFFFFF
+
 # ── Shell integration ─────────────────────────────────
 shell-integration-features = cursor,sudo,title
+
+scrollback-limit = 10000
